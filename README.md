@@ -2,24 +2,22 @@
 
 Independent project. Not client work: the systems under test are a site and an API I built and maintain myself, so every finding here can be reproduced against the live URLs.
 
-## What was tested
+## What the pack covers
 
 **Al-Khabar Al-Yaqeen** — a static Arabic news portal at https://jamesronaldo4711-pixel.github.io/
-13 sourced articles, tools pages, app demos, five Android packages for download, 10 URLs in `sitemap.xml`.
-Build under test: live production, last modified 6 December 2026 18:42 GMT.
+13 sourced articles, tools pages, app demos, five Android packages for download, 10 URLs in `sitemap.xml`. Build under test: live production, last modified 6 December 2026 18:42 GMT.
 
 **Caption compliance API** — a service that reads SRT/VTT subtitle files and scores every cue on line length, reading speed and mixed-direction runs (Latin words or digits inside an Arabic line).
 
-## What is in this repo
+The pack documents, produced for this project:
 
-| File | What it is |
-| --- | --- |
-| `QA-Test-Plan-AlKhabar-QA-TP-ALK-001.pdf` | Test plan: scope, approach, environment, entry and exit criteria, risk areas |
-| `QA-Test-Cases-AlKhabar-QA-TC-ALK-001.xlsx` | 38 test cases across nine areas, with steps, expected result, actual result and status |
-| `test-cases.csv` | The same 38 cases as CSV, readable in the browser without Excel |
-| `QA-Bug-Report-AlKhabar-QA-BR-ALK-001.pdf` | 12 findings: 0 critical, 0 high, 3 medium, 7 low, 2 informational, each with steps, expected versus actual and evidence |
-| `QA-Test-Summary-AlKhabar-QA-TSR-ALK-001.pdf` | Execution summary: per-area pass and fail table, verdict, what is left open |
-| `QA-API-Test-Report-Caption-Engine-QA-API-CAP-001.pdf` | API checks on the caption engine: requests, responses, status codes, payload validation |
+- A test plan: scope, approach, environment, entry and exit criteria, risk areas.
+- 38 test cases across nine areas, with steps, expected result, actual result and status (XLSX, plus a CSV copy).
+- A defect report: 12 findings — 0 critical, 0 high, 3 medium, 7 low, 2 informational — each with steps, expected versus actual and evidence.
+- A test summary: per-area pass and fail table, verdict, what is left open.
+- An API test report for the caption engine: requests, responses, status codes, payload validation.
+
+The documents are not in this repository yet. Until they are added, ask for them at jamesronaldo4711@gmail.com and they go out as a pack.
 
 ## Results
 
