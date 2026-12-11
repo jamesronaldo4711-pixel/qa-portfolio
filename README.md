@@ -7,7 +7,7 @@ https://drive.google.com/drive/folders/1_YUJnQKWSLXowRkZFyPOqa59WqNSn-Ys
 
 ## What was tested
 
-**Al-Khabar Al-Yaqeen** — a static Arabic news portal at https://jamesronaldo4711-pixel.github.io/
+**Al-Khabar Al-Yaqeen** — a static Arabic news portal at https://eslamkaram-eg.github.io/
 13 sourced articles, tools pages, app demos, five Android packages for download, 10 URLs in `sitemap.xml`. Build under test: live production, last modified 6 December 2026 18:42 GMT.
 
 **Caption compliance API** — a service that reads SRT/VTT subtitle files and scores every cue on line length, reading speed and mixed-direction runs (Latin words or digits inside an Arabic line).
@@ -51,4 +51,4 @@ Tools used: Python 3, `curl`, browser developer tools (console and network), man
 
 Everything here was produced by me on my own products. No client system, client data, customer record or third-party confidential material is included, and no client or employer is claimed anywhere in these documents.
 
-Contact: jamesronaldo4711@gmail.com · portfolio: https://jamesronaldo4711-pixel.github.io/portfolio/
+Contact: jamesronaldo4711@gmail.com · portfolio: https://eslamkaram-eg.github.io/portfolio/
